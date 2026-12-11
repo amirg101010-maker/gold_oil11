@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gold oil — автосервис в Казани</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./demo.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="#">Gold <b>oil</b></a><nav><a href="#about">О компании</a><a href="#services">Услуги</a><a href="#booking">Запись</a><a href="#contacts">Контакты</a><a href="./reviews.html">Отзывы</a></nav><a href="tel:+71112223344">Демо: +7 (111) 222-33-44</a></header>
+<main>
+<section class="hero"><h1><em>Gold oil —</em> автосервис в Казани</h1><p>Казань, проспект Победы, 222</p><div class="actions"><a class="btn" href="#booking">Оставить заявку</a><a class="btn secondary" href="tel:+71112223344">Позвонить</a></div></section>
+<section id="about"><h2>О компании</h2><p class="muted">Gold oil — автосервис в Казани на проспекте Победы, 222. Здесь можно заменить масло и фильтры, пройти плановое ТО или диагностику, обслужить подвеску и тормоза.</p></section>
+<section id="services"><h2>Услуги</h2><p class="muted price-note">Ориентировочная стоимость работ. Запчасти и расходные материалы оплачиваются отдельно.</p><div class="grid">
+  <article>
+    <h3>Замена масла и фильтров</h3>
+    <p>Замена моторного масла и подбор фильтров для вашего автомобиля.</p>
+    <p>Время работы: ≈ 30–60 мин</p>
+    <p>Цена и время зависят от сложности работ.</p>
+    <a href="#booking" data-select-service="service-0">от 1 200 ₽</a>
+  </article>
+  <article>
+    <h3>Техническое обслуживание</h3>
+    <p>Плановая проверка автомобиля и замена расходных материалов.</p>
+    <p>Время работы: ≈ 1–2 ч</p>
+    <p>Цена и время зависят от сложности работ.</p>
+    <a href="#booking" data-select-service="service-1">от 2 500 ₽</a>
+  </article>
+  <article>
+    <h3>Диагностика</h3>
+    <p>Поиск причины неисправности и проверка систем автомобиля.</p>
+    <p>Время работы: ≈ 30–60 мин</p>
+    <p>Цена и время зависят от сложности работ.</p>
+    <a href="#booking" data-select-service="service-2">от 1 000 ₽</a>
+  </article>
+  <article>
+    <h3>Ремонт ходовой части</h3>
+    <p>Проверка подвески и замена изношенных деталей.</p>
+    <p>Время работы: ≈ 1–3 ч</p>
+    <p>Цена и время зависят от сложности работ.</p>
+    <a href="#booking" data-select-service="service-3">от 1 500 ₽</a>
+  </article>
+  <article>
+    <h3>Обслуживание тормозной системы</h3>
+    <p>Проверка дисков, колодок и состояния тормозной жидкости.</p>
+    <p>Время работы: ≈ 30 мин – 2 ч</p>
+    <p>Цена и время зависят от сложности работ.</p>
+    <a href="#booking" data-select-service="service-4">от 1 600 ₽</a>
+  </article>
+</div></section>
+<section id="booking"><div><h2>Запись на обслуживание</h2><p class="muted">Выберите дату и пример времени по Казани.</p><a href="tel:+71112223344">Демо: +7 (111) 222-33-44</a></div><form id="demo-booking"><label>Имя *<input autocomplete="off" maxlength="100" required pattern=".*\S.*" title="Введите имя"></label><label>Телефон *<input type="tel" autocomplete="off" maxlength="30" required placeholder="+7 (___) ___-__-__"></label><label>Электронная почта<input type="email" autocomplete="off" maxlength="254"></label><div class="form-pair"><label>Марка и модель<input maxlength="100" placeholder="Например, Kia Rio"></label><label>Год выпуска<input type="number" min="1886" step="1" placeholder="Например, 2019"></label></div><div class="form-pair"><label>Дата (Казань) *<input id="booking-date" type="date" required></label><label>Время (Казань) *<select id="booking-time" required aria-describedby="booking-time-hint"><option value="">Выберите время</option></select></label></div><p id="booking-time-hint" class="muted" aria-live="polite"></p><fieldset id="service-options"><legend>Услуги</legend><p class="muted">Можно выбрать несколько.</p>
+  <label><input id="service-0" type="checkbox"> Замена масла и фильтров</label>
+  <label><input id="service-1" type="checkbox"> Техническое обслуживание</label>
+  <label><input id="service-2" type="checkbox"> Диагностика</label>
+  <label><input id="service-3" type="checkbox"> Ремонт ходовой части</label>
+  <label><input id="service-4" type="checkbox"> Обслуживание тормозной системы</label>
+</fieldset><label>Комментарий<textarea rows="3" maxlength="1000"></textarea></label><p class="muted">Демонстрационная форма. Используйте вымышленные контакты. Данные не отправляются.</p><button type="submit">Проверить демо-запись</button><div role="status"></div></form></section>
+
+</main>
+<footer id="contacts"><h2>Контакты</h2><p>Казань, проспект Победы, 222</p><p id="hours">Пн–Пт: 08:00–20:00 · Сб: 10:00–18:00 · Вс: выходной (по Казани)</p><div class="actions"><a href="tel:+71112223344">Демо: +7 (111) 222-33-44</a><a class="btn secondary" target="_blank" rel="noopener" href="https://yandex.ru/maps/?rtext=~Казань%2C%20проспект%20Победы%2C%20222&rtt=auto">Построить маршрут</a></div></footer>
+<dialog id="booking-thanks" aria-labelledby="thanks-heading">
+  <h2 id="thanks-heading">Демо-запись проверена</h2>
+  <p>Данные не отправлены. Время визита не бронировалось.</p>
+  <p id="booked-time"></p>
+  <form method="dialog"><button autofocus>Закрыть</button></form>
+</dialog>
+<a class="btn mobile-booking" href="#booking">Оставить заявку</a>
+<button id="chat-open" type="button" aria-label="Открыть демо-чат" aria-haspopup="dialog"><span aria-hidden="true">💬</span></button>
+<dialog id="manager-chat" aria-labelledby="chat-title">
+  <header><strong id="chat-title">Демо-чат Gold oil</strong><button id="chat-close" type="button" aria-label="Закрыть чат">×</button></header>
+  <div role="log" aria-live="polite" id="chat-log"><p>Здравствуйте! Выберите один из вопросов ниже.</p></div>
+  <div id="chat-quick" role="group" aria-label="Быстрые вопросы">
+    <button type="button" data-action="prices">Цены</button>
+    <button type="button" data-action="hours">График работы</button>
+    <button type="button" data-action="booking">Как записаться</button>
+  </div>
+  <template id="chat-prices"><ul>
+    <li>Замена масла и фильтров — от 1 200 ₽</li>
+    <li>Техническое обслуживание — от 2 500 ₽</li>
+    <li>Диагностика — от 1 000 ₽</li>
+    <li>Ремонт ходовой части — от 1 500 ₽</li>
+    <li>Обслуживание тормозной системы — от 1 600 ₽</li>
+  </ul></template>
+  <a href="#booking" id="chat-book">Перейти к демо-форме</a>
+</dialog>
+</body>
+</html>
